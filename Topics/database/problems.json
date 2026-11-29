@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-28T17:50:37.770Z",
+  "updatedAt": "2026-11-29T17:31:43.402Z",
   "problems": [
     {
       "frontendId": "175",
@@ -440,6 +440,26 @@
           "path": "1148-article-views-i/1148-article-views-i.py",
           "sha": "ff1122db47206b76d733cf0d04c952aeafc63dda",
           "lastSyncedAt": "2026-11-13T17:28:24.600Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1193",
+      "title": "Monthly Transactions I",
+      "slug": "monthly-transactions-i",
+      "problemName": "1193-monthly-transactions-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/monthly-transactions-i/",
+      "folderPath": "1193-monthly-transactions-i/",
+      "readmePath": "1193-monthly-transactions-i/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1193-monthly-transactions-i.sql",
+          "path": "1193-monthly-transactions-i/1193-monthly-transactions-i.sql",
+          "sha": "71e6fdb01cffdded390d8d12e361e560062894f5",
+          "lastSyncedAt": "2026-11-29T17:31:43.402Z"
         }
       ]
     },
