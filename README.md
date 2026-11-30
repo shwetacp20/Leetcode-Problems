@@ -6,22 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 157 | 88 | 51 | 18 |
+| 163 | 92 | 53 | 18 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 15 days | 130 |
+| 12 days | 15 days | 136 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-06 | 1 |
-| 2026-11-07 | 1 |
-| 2026-11-08 | 1 |
-| 2026-11-09 | 1 |
-| 2026-11-11 | 1 |
-| 2026-11-12 | 1 |
 | 2026-11-14 | 2 |
 | 2026-11-15 | 1 |
 | 2026-11-19 | 1 |
@@ -30,20 +24,26 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-11-22 | 2 |
 | 2026-11-23 | 1 |
 | 2026-11-24 | 1 |
+| 2026-11-25 | 1 |
+| 2026-11-26 | 1 |
+| 2026-11-27 | 1 |
+| 2026-11-28 | 1 |
+| 2026-11-29 | 1 |
+| 2026-11-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 69 | 44% |
-| Database | 37 | 24% |
-| String | 36 | 23% |
-| Math | 35 | 22% |
-| Hash Table | 25 | 16% |
+| Array | 69 | 42% |
+| Database | 43 | 26% |
+| String | 36 | 22% |
+| Math | 35 | 21% |
+| Hash Table | 25 | 15% |
 | Two Pointers | 18 | 11% |
 | Binary Search | 13 | 8% |
 | Dynamic Programming | 13 | 8% |
-| Sorting | 12 | 8% |
+| Sorting | 12 | 7% |
 | Bit Manipulation | 10 | 6% |
 
 ## Topics
@@ -62,7 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 6 |
 | [Data Structures](Topics/data-structures/) | 0 |
-| [Database](Topics/database/) | 37 |
+| [Database](Topics/database/) | 43 |
 | [Depth-First Search](Topics/depth-first-search/) | 5 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 13 |
