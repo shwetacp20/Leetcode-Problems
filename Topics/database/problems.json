@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-11-30T16:38:03.805Z",
+  "updatedAt": "2026-12-01T14:07:24.935Z",
   "problems": [
     {
       "frontendId": "175",
@@ -905,6 +905,14 @@
       "folderPath": "2356-number-of-unique-subjects-taught-by-each-teacher/",
       "readmePath": "2356-number-of-unique-subjects-taught-by-each-teacher/README.md",
       "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "2356-number-of-unique-subjects-taught-by-each-teacher.sql",
+          "path": "2356-number-of-unique-subjects-taught-by-each-teacher/2356-number-of-unique-subjects-taught-by-each-teacher.sql",
+          "sha": "60deca00d3f4a72de198d189632ea76c779a548e",
+          "lastSyncedAt": "2026-12-01T14:07:24.935Z"
+        },
         {
           "language": "Pandas",
           "extension": ".py",
