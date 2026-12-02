@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-02T16:53:33.997Z",
+  "updatedAt": "2026-12-02T16:55:38.698Z",
   "problems": [
     {
       "frontendId": "175",
@@ -792,6 +792,26 @@
           "path": "1693-daily-leads-and-partners/1693-daily-leads-and-partners.py",
           "sha": "92efe8b4c446cf96e1acf2fce75cef7fc3642cb4",
           "lastSyncedAt": "2026-11-13T17:27:35.605Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1729",
+      "title": "Find Followers Count",
+      "slug": "find-followers-count",
+      "problemName": "1729-find-followers-count",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-followers-count/",
+      "folderPath": "1729-find-followers-count/",
+      "readmePath": "1729-find-followers-count/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1729-find-followers-count.sql",
+          "path": "1729-find-followers-count/1729-find-followers-count.sql",
+          "sha": "fdf674a501830975a067e456257d35906ca6ef74",
+          "lastSyncedAt": "2026-12-02T16:55:38.698Z"
         }
       ]
     },
