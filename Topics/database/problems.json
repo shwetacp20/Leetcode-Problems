@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T14:09:04.528Z",
+  "updatedAt": "2026-12-02T16:53:33.997Z",
   "problems": [
     {
       "frontendId": "175",
@@ -313,6 +313,14 @@
       "folderPath": "0596-classes-with-at-least-5-students/",
       "readmePath": "0596-classes-with-at-least-5-students/README.md",
       "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0596-classes-with-at-least-5-students.sql",
+          "path": "0596-classes-with-at-least-5-students/0596-classes-with-at-least-5-students.sql",
+          "sha": "39494fa3d7709c94d8b248fa7bbe7c6fd7d5f30f",
+          "lastSyncedAt": "2026-12-02T16:53:33.997Z"
+        },
         {
           "language": "Pandas",
           "extension": ".py",
