@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-03T17:53:57.669Z",
+  "updatedAt": "2026-12-04T15:35:26.123Z",
   "problems": [
     {
       "frontendId": "175",
@@ -832,6 +832,26 @@
           "path": "1729-find-followers-count/1729-find-followers-count.sql",
           "sha": "fdf674a501830975a067e456257d35906ca6ef74",
           "lastSyncedAt": "2026-12-02T16:55:38.698Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1731",
+      "title": "The Number of Employees Which Report to Each Employee",
+      "slug": "the-number-of-employees-which-report-to-each-employee",
+      "problemName": "1731-the-number-of-employees-which-report-to-each-employee",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/",
+      "folderPath": "1731-the-number-of-employees-which-report-to-each-employee/",
+      "readmePath": "1731-the-number-of-employees-which-report-to-each-employee/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1731-the-number-of-employees-which-report-to-each-employee.sql",
+          "path": "1731-the-number-of-employees-which-report-to-each-employee/1731-the-number-of-employees-which-report-to-each-employee.sql",
+          "sha": "5957d7da5b38a36428f0646ab1fed5fcb8b78662",
+          "lastSyncedAt": "2026-12-04T15:35:26.123Z"
         }
       ]
     },
