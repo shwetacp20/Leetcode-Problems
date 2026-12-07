@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-06T16:14:47.757Z",
+  "updatedAt": "2026-12-07T17:30:38.841Z",
   "problems": [
     {
       "frontendId": "175",
@@ -777,6 +777,14 @@
       "folderPath": "1667-fix-names-in-a-table/",
       "readmePath": "1667-fix-names-in-a-table/README.md",
       "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1667-fix-names-in-a-table.sql",
+          "path": "1667-fix-names-in-a-table/1667-fix-names-in-a-table.sql",
+          "sha": "21bc69af5fd220aa7d573a1fbedd744239da32b1",
+          "lastSyncedAt": "2026-12-07T17:30:38.841Z"
+        },
         {
           "language": "Pandas",
           "extension": ".py",
