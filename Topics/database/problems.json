@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-07T17:30:38.841Z",
+  "updatedAt": "2026-12-08T15:31:36.554Z",
   "problems": [
     {
       "frontendId": "175",
@@ -697,6 +697,14 @@
       "folderPath": "1527-patients-with-a-condition/",
       "readmePath": "1527-patients-with-a-condition/README.md",
       "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1527-patients-with-a-condition.sql",
+          "path": "1527-patients-with-a-condition/1527-patients-with-a-condition.sql",
+          "sha": "77a8b2f541df61d58d5fa00888590b66df9d49a1",
+          "lastSyncedAt": "2026-12-08T15:31:36.554Z"
+        },
         {
           "language": "Pandas",
           "extension": ".py",
