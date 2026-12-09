@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-09T15:20:08.224Z",
+  "updatedAt": "2026-12-09T15:24:03.552Z",
   "problems": [
     {
       "frontendId": "175",
@@ -632,6 +632,26 @@
           "path": "1280-students-and-examinations/1280-students-and-examinations.py",
           "sha": "4d18e0431ae9a9ef223957e750588205a6a51452",
           "lastSyncedAt": "2026-11-16T17:41:32.451Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1327",
+      "title": "List the Products Ordered in a Period",
+      "slug": "list-the-products-ordered-in-a-period",
+      "problemName": "1327-list-the-products-ordered-in-a-period",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/list-the-products-ordered-in-a-period/",
+      "folderPath": "1327-list-the-products-ordered-in-a-period/",
+      "readmePath": "1327-list-the-products-ordered-in-a-period/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1327-list-the-products-ordered-in-a-period.sql",
+          "path": "1327-list-the-products-ordered-in-a-period/1327-list-the-products-ordered-in-a-period.sql",
+          "sha": "fbc9200b2a72141c888676331dd1954ef84c6594",
+          "lastSyncedAt": "2026-12-09T15:24:03.552Z"
         }
       ]
     },
