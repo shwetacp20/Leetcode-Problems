@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-09T15:18:25.777Z",
+  "updatedAt": "2026-12-09T15:20:08.224Z",
   "problems": [
     {
       "frontendId": "175",
@@ -673,6 +673,14 @@
       "folderPath": "1484-group-sold-products-by-the-date/",
       "readmePath": "1484-group-sold-products-by-the-date/README.md",
       "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1484-group-sold-products-by-the-date.sql",
+          "path": "1484-group-sold-products-by-the-date/1484-group-sold-products-by-the-date.sql",
+          "sha": "c412bfe9b3a322e82367cad316878a62ba4d1df8",
+          "lastSyncedAt": "2026-12-09T15:20:08.224Z"
+        },
         {
           "language": "Pandas",
           "extension": ".py",
