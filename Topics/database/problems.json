@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-08T15:31:36.554Z",
+  "updatedAt": "2026-12-09T15:16:19.081Z",
   "problems": [
     {
       "frontendId": "175",
@@ -137,6 +137,14 @@
       "folderPath": "0196-delete-duplicate-emails/",
       "readmePath": "0196-delete-duplicate-emails/README.md",
       "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0196-delete-duplicate-emails.sql",
+          "path": "0196-delete-duplicate-emails/0196-delete-duplicate-emails.sql",
+          "sha": "f335f3cc987958d9556f78b6a5341b8bcd236bd9",
+          "lastSyncedAt": "2026-12-09T15:16:19.081Z"
+        },
         {
           "language": "Pandas",
           "extension": ".py",
