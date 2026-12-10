@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-09T15:24:03.552Z",
+  "updatedAt": "2026-12-10T16:38:42.868Z",
   "problems": [
     {
       "frontendId": "175",
@@ -721,6 +721,14 @@
       "folderPath": "1517-find-users-with-valid-e-mails/",
       "readmePath": "1517-find-users-with-valid-e-mails/README.md",
       "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1517-find-users-with-valid-e-mails.sql",
+          "path": "1517-find-users-with-valid-e-mails/1517-find-users-with-valid-e-mails.sql",
+          "sha": "5292377b66a218c38672704a9561557501c58f0f",
+          "lastSyncedAt": "2026-12-10T16:38:42.868Z"
+        },
         {
           "language": "Pandas",
           "extension": ".py",
