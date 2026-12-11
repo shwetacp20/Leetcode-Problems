@@ -6,18 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 170 | 99 | 53 | 18 |
+| 172 | 100 | 54 | 18 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 18 days | 142 |
+| 1 days | 18 days | 144 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-23 | 1 |
-| 2026-11-24 | 1 |
 | 2026-11-25 | 1 |
 | 2026-11-26 | 1 |
 | 2026-11-27 | 1 |
@@ -30,17 +28,19 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-04 | 1 |
 | 2026-12-05 | 2 |
 | 2026-12-06 | 1 |
+| 2026-12-09 | 1 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 69 | 41% |
-| Database | 50 | 29% |
+| Array | 69 | 40% |
+| Database | 52 | 30% |
 | String | 36 | 21% |
-| Math | 35 | 21% |
+| Math | 35 | 20% |
 | Hash Table | 25 | 15% |
-| Two Pointers | 18 | 11% |
+| Two Pointers | 18 | 10% |
 | Binary Search | 13 | 8% |
 | Dynamic Programming | 13 | 8% |
 | Sorting | 12 | 7% |
@@ -62,7 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 6 |
 | [Data Structures](Topics/data-structures/) | 0 |
-| [Database](Topics/database/) | 50 |
+| [Database](Topics/database/) | 52 |
 | [Depth-First Search](Topics/depth-first-search/) | 5 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 13 |
