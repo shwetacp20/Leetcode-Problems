@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-11T13:09:16.763Z",
+  "updatedAt": "2026-12-11T13:10:44.520Z",
   "problems": [
     {
       "frontendId": "175",
@@ -444,6 +444,26 @@
           "path": "0620-not-boring-movies/0620-not-boring-movies.sql",
           "sha": "8fd9a1895c28cf9a3f5a20d5bc8b243485a15214",
           "lastSyncedAt": "2026-11-24T17:39:00.222Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1045",
+      "title": "Customers Who Bought All Products",
+      "slug": "customers-who-bought-all-products",
+      "problemName": "1045-customers-who-bought-all-products",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/customers-who-bought-all-products/",
+      "folderPath": "1045-customers-who-bought-all-products/",
+      "readmePath": "1045-customers-who-bought-all-products/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1045-customers-who-bought-all-products.sql",
+          "path": "1045-customers-who-bought-all-products/1045-customers-who-bought-all-products.sql",
+          "sha": "8baece5c580570204908214330a6c826b13fde02",
+          "lastSyncedAt": "2026-12-11T13:10:44.520Z"
         }
       ]
     },
