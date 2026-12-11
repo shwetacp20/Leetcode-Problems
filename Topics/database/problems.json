@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-10T16:38:42.868Z",
+  "updatedAt": "2026-12-11T13:06:56.662Z",
   "problems": [
     {
       "frontendId": "175",
@@ -200,6 +200,26 @@
           "path": "0511-game-play-analysis-i/0511-game-play-analysis-i.py",
           "sha": "820f3c6a28450fb46ce659553b15aafa014089db",
           "lastSyncedAt": "2026-11-13T17:27:47.768Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "550",
+      "title": "Game Play Analysis IV",
+      "slug": "game-play-analysis-iv",
+      "problemName": "0550-game-play-analysis-iv",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/game-play-analysis-iv/",
+      "folderPath": "0550-game-play-analysis-iv/",
+      "readmePath": "0550-game-play-analysis-iv/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0550-game-play-analysis-iv.sql",
+          "path": "0550-game-play-analysis-iv/0550-game-play-analysis-iv.sql",
+          "sha": "118b92fcb7e6cf69ddf4bb2de3d12abf21f8f52e",
+          "lastSyncedAt": "2026-12-11T13:06:56.662Z"
         }
       ]
     },
