@@ -6,7 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 173 | 100 | 55 | 18 |
+| 174 | 100 | 56 | 18 |
 
 ## Activity
 
@@ -29,20 +29,20 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-05 | 2 |
 | 2026-12-06 | 1 |
 | 2026-12-09 | 1 |
-| 2026-12-11 | 2 |
+| 2026-12-11 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 69 | 40% |
-| Database | 53 | 31% |
+| Database | 54 | 31% |
 | String | 36 | 21% |
 | Math | 35 | 20% |
 | Hash Table | 25 | 14% |
 | Two Pointers | 18 | 10% |
-| Binary Search | 13 | 8% |
-| Dynamic Programming | 13 | 8% |
+| Binary Search | 13 | 7% |
+| Dynamic Programming | 13 | 7% |
 | Sorting | 12 | 7% |
 | Bit Manipulation | 10 | 6% |
 
@@ -62,7 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 6 |
 | [Data Structures](Topics/data-structures/) | 0 |
-| [Database](Topics/database/) | 53 |
+| [Database](Topics/database/) | 54 |
 | [Depth-First Search](Topics/depth-first-search/) | 5 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 13 |
