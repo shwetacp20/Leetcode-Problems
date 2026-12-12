@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-12T16:12:18.371Z",
+  "updatedAt": "2026-12-12T16:13:55.903Z",
   "problems": [
     {
       "frontendId": "175",
@@ -664,6 +664,26 @@
           "path": "1193-monthly-transactions-i/1193-monthly-transactions-i.sql",
           "sha": "71e6fdb01cffdded390d8d12e361e560062894f5",
           "lastSyncedAt": "2026-11-29T17:31:43.402Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1204",
+      "title": "Last Person to Fit in the Bus",
+      "slug": "last-person-to-fit-in-the-bus",
+      "problemName": "1204-last-person-to-fit-in-the-bus",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/last-person-to-fit-in-the-bus/",
+      "folderPath": "1204-last-person-to-fit-in-the-bus/",
+      "readmePath": "1204-last-person-to-fit-in-the-bus/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1204-last-person-to-fit-in-the-bus.sql",
+          "path": "1204-last-person-to-fit-in-the-bus/1204-last-person-to-fit-in-the-bus.sql",
+          "sha": "2b3a8d991d334b6e84cb00caa1ce52060cd3f18f",
+          "lastSyncedAt": "2026-12-12T16:13:55.903Z"
         }
       ]
     },
