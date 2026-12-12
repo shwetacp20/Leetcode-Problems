@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-11T13:11:40.864Z",
+  "updatedAt": "2026-12-12T16:12:18.371Z",
   "problems": [
     {
       "frontendId": "175",
@@ -604,6 +604,26 @@
           "path": "1148-article-views-i/1148-article-views-i.py",
           "sha": "ff1122db47206b76d733cf0d04c952aeafc63dda",
           "lastSyncedAt": "2026-11-13T17:28:24.600Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1164",
+      "title": "Product Price at a Given Date",
+      "slug": "product-price-at-a-given-date",
+      "problemName": "1164-product-price-at-a-given-date",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-price-at-a-given-date/",
+      "folderPath": "1164-product-price-at-a-given-date/",
+      "readmePath": "1164-product-price-at-a-given-date/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1164-product-price-at-a-given-date.sql",
+          "path": "1164-product-price-at-a-given-date/1164-product-price-at-a-given-date.sql",
+          "sha": "a3793908c50ab7bf6c498b11d6e01a55f29d4df9",
+          "lastSyncedAt": "2026-12-12T16:12:18.371Z"
         }
       ]
     },
