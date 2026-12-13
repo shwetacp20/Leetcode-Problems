@@ -12,7 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 18 days | 145 |
+| 0 days | 18 days | 145 |
 
 | Date | Problems |
 | --- | ---: |
