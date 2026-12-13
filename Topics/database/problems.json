@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-13T14:50:41.379Z",
+  "updatedAt": "2026-12-13T14:51:43.797Z",
   "problems": [
     {
       "frontendId": "175",
@@ -464,6 +464,26 @@
           "path": "0620-not-boring-movies/0620-not-boring-movies.sql",
           "sha": "8fd9a1895c28cf9a3f5a20d5bc8b243485a15214",
           "lastSyncedAt": "2026-11-24T17:39:00.222Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "626",
+      "title": "Exchange Seats",
+      "slug": "exchange-seats",
+      "problemName": "0626-exchange-seats",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/exchange-seats/",
+      "folderPath": "0626-exchange-seats/",
+      "readmePath": "0626-exchange-seats/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0626-exchange-seats.sql",
+          "path": "0626-exchange-seats/0626-exchange-seats.sql",
+          "sha": "f2e82d527090c882b46d238e2ec2fd9cebe1932d",
+          "lastSyncedAt": "2026-12-13T14:51:43.797Z"
         }
       ]
     },
