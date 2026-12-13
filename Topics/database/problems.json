@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-13T14:55:33.068Z",
+  "updatedAt": "2026-12-13T14:56:07.807Z",
   "problems": [
     {
       "frontendId": "175",
@@ -308,6 +308,26 @@
           "path": "0584-find-customer-referee/0584-find-customer-referee.sql",
           "sha": "06c29912d6c9505f9540aca84e7f7cf22caa3d18",
           "lastSyncedAt": "2026-11-16T17:40:10.027Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "585",
+      "title": "Investments in 2016",
+      "slug": "investments-in-2016",
+      "problemName": "0585-investments-in-2016",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/investments-in-2016/",
+      "folderPath": "0585-investments-in-2016/",
+      "readmePath": "0585-investments-in-2016/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0585-investments-in-2016.sql",
+          "path": "0585-investments-in-2016/0585-investments-in-2016.sql",
+          "sha": "582e3d286fcb553cddddc453eb3dbf88ba484f96",
+          "lastSyncedAt": "2026-12-13T14:56:07.807Z"
         }
       ]
     },
