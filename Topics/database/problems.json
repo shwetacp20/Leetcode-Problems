@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-13T14:54:17.212Z",
+  "updatedAt": "2026-12-13T14:55:33.068Z",
   "problems": [
     {
       "frontendId": "175",
@@ -384,6 +384,26 @@
           "path": "0596-classes-with-at-least-5-students/0596-classes-with-at-least-5-students.py",
           "sha": "7bc4195a24b572c8427dedc95955922f9714117b",
           "lastSyncedAt": "2026-11-13T17:27:42.590Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "602",
+      "title": "Friend Requests II: Who Has the Most Friends",
+      "slug": "friend-requests-ii-who-has-the-most-friends",
+      "problemName": "0602-friend-requests-ii-who-has-the-most-friends",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/",
+      "folderPath": "0602-friend-requests-ii-who-has-the-most-friends/",
+      "readmePath": "0602-friend-requests-ii-who-has-the-most-friends/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0602-friend-requests-ii-who-has-the-most-friends.sql",
+          "path": "0602-friend-requests-ii-who-has-the-most-friends/0602-friend-requests-ii-who-has-the-most-friends.sql",
+          "sha": "5307ead71daebd58fb688169e88b12f62b8535ef",
+          "lastSyncedAt": "2026-12-13T14:55:33.068Z"
         }
       ]
     },
