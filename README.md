@@ -6,7 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 178 | 100 | 60 | 18 |
+| 179 | 100 | 61 | 18 |
 
 ## Activity
 
@@ -29,14 +29,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-09 | 1 |
 | 2026-12-11 | 4 |
 | 2026-12-12 | 2 |
-| 2026-12-13 | 1 |
+| 2026-12-13 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 69 | 39% |
-| Database | 58 | 33% |
+| Database | 59 | 33% |
 | String | 36 | 20% |
 | Math | 35 | 20% |
 | Hash Table | 25 | 14% |
@@ -62,7 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 6 |
 | [Data Structures](Topics/data-structures/) | 0 |
-| [Database](Topics/database/) | 58 |
+| [Database](Topics/database/) | 59 |
 | [Depth-First Search](Topics/depth-first-search/) | 5 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 13 |
