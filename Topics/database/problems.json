@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-13T14:51:43.797Z",
+  "updatedAt": "2026-12-13T14:53:00.390Z",
   "problems": [
     {
       "frontendId": "175",
@@ -792,6 +792,26 @@
           "path": "1327-list-the-products-ordered-in-a-period/1327-list-the-products-ordered-in-a-period.sql",
           "sha": "fbc9200b2a72141c888676331dd1954ef84c6594",
           "lastSyncedAt": "2026-12-09T15:24:03.552Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1341",
+      "title": "Movie Rating",
+      "slug": "movie-rating",
+      "problemName": "1341-movie-rating",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/movie-rating/",
+      "folderPath": "1341-movie-rating/",
+      "readmePath": "1341-movie-rating/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1341-movie-rating.sql",
+          "path": "1341-movie-rating/1341-movie-rating.sql",
+          "sha": "fe8fb78e60529ef7401f0b1924bc211eebfb1da7",
+          "lastSyncedAt": "2026-12-13T14:53:00.390Z"
         }
       ]
     },
