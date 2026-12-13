@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-13T14:53:00.390Z",
+  "updatedAt": "2026-12-13T14:54:17.212Z",
   "problems": [
     {
       "frontendId": "175",
@@ -772,6 +772,26 @@
           "path": "1280-students-and-examinations/1280-students-and-examinations.py",
           "sha": "4d18e0431ae9a9ef223957e750588205a6a51452",
           "lastSyncedAt": "2026-11-16T17:41:32.451Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1321",
+      "title": "Restaurant Growth",
+      "slug": "restaurant-growth",
+      "problemName": "1321-restaurant-growth",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/restaurant-growth/",
+      "folderPath": "1321-restaurant-growth/",
+      "readmePath": "1321-restaurant-growth/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1321-restaurant-growth.sql",
+          "path": "1321-restaurant-growth/1321-restaurant-growth.sql",
+          "sha": "4cf7cbf8539fdbee37b9b5ba8affb55c1841fb85",
+          "lastSyncedAt": "2026-12-13T14:54:17.212Z"
         }
       ]
     },
