@@ -6,18 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 182 | 100 | 64 | 18 |
+| 185 | 101 | 65 | 19 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 18 days | 146 |
+| 5 days | 18 days | 148 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-27 | 1 |
-| 2026-11-28 | 1 |
 | 2026-11-29 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-01 | 1 |
@@ -29,28 +27,30 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-09 | 1 |
 | 2026-12-11 | 4 |
 | 2026-12-12 | 2 |
-| 2026-12-13 | 5 |
+| 2026-12-13 | 6 |
+| 2026-12-14 | 1 |
+| 2026-12-15 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 69 | 38% |
-| Database | 62 | 34% |
-| String | 36 | 20% |
-| Math | 35 | 19% |
+| Array | 71 | 38% |
+| Database | 63 | 34% |
+| Math | 36 | 19% |
+| String | 36 | 19% |
 | Hash Table | 25 | 14% |
-| Two Pointers | 18 | 10% |
+| Two Pointers | 19 | 10% |
+| Dynamic Programming | 14 | 8% |
 | Binary Search | 13 | 7% |
-| Dynamic Programming | 13 | 7% |
-| Sorting | 12 | 7% |
+| Sorting | 12 | 6% |
 | Bit Manipulation | 10 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 69 |
+| [Array](Topics/array/) | 71 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 13 |
@@ -62,10 +62,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 6 |
 | [Data Structures](Topics/data-structures/) | 0 |
-| [Database](Topics/database/) | 62 |
+| [Database](Topics/database/) | 63 |
 | [Depth-First Search](Topics/depth-first-search/) | 5 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 13 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 14 |
 | [Enumeration](Topics/enumeration/) | 5 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 3 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
@@ -80,7 +80,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 35 |
+| [Math](Topics/math/) | 36 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 2 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
@@ -102,7 +102,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tree](Topics/tree/) | 4 |
 | [Trie](Topics/trie/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 18 |
+| [Two Pointers](Topics/two-pointers/) | 19 |
 | [Union-Find](Topics/union-find/) | 1 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 1 |
